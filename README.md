@@ -8,7 +8,7 @@ O Condeli junta num só lugar o que o condomínio precisa: cobranças com Pix e 
 
 🔗 Site: [condeli.com.br](https://condeli.com.br)
 
-> 🔒 O código-fonte é **privado** (produto comercial). Este repositório é uma vitrine: mostra o que o sistema faz, como ele é organizado e as tecnologias usadas. Posso apresentar o código em entrevista.
+> 🔒 O código-fonte é **privado** (produto comercial). Este repositório é uma vitrine: mostra o que o sistema faz, como ele é organizado e as tecnologias usadas.
 
 ---
 
